@@ -1,14 +1,14 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-11-29 01:26:39 AM IST",
+  "updated_at": "2026-11-29 03:20:27 AM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 4,
-  "unseen_auto_published_count": 1575,
+  "pruned_posts_last_run": 5,
+  "unseen_auto_published_count": 1587,
   "category_counts": {
-    "latest_jobs": 460,
-    "results": 278,
+    "latest_jobs": 465,
+    "results": 284,
     "admit_cards": 289,
-    "answer_keys": 68,
+    "answer_keys": 69,
     "syllabus": 143,
     "admissions": 337
   },
