@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-04 12:23:26 PM IST",
+  "updated_at": "2026-12-04 10:26:49 PM IST",
   "window_days": 15,
   "pruned_posts_last_run": 13,
-  "unseen_auto_published_count": 1297,
+  "unseen_auto_published_count": 1349,
   "category_counts": {
-    "latest_jobs": 379,
-    "results": 234,
-    "admit_cards": 268,
-    "answer_keys": 57,
-    "syllabus": 118,
-    "admissions": 241
+    "latest_jobs": 389,
+    "results": 244,
+    "admit_cards": 279,
+    "answer_keys": 66,
+    "syllabus": 120,
+    "admissions": 251
   },
   "trending_top_6": [
     {
@@ -41,6 +41,15 @@
       "active": true
     },
     {
+      "id": "cd04ed240e49",
+      "title": "GDS 1st Merit List 2026 Out for 23757 Posts, India Post Circle-wise Result PDF",
+      "sub": "Result",
+      "url": "https://indiapostgdsonline.gov.in",
+      "details": "Official notification for GDS 1st Merit List 2026 Out for 23757 Posts, India Post Circle-wise Result PDF. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
       "id": "0b83fe674ce6",
       "title": "IBPS Clerk Prelims Result 2026 Out Today",
       "sub": "Result",
@@ -55,15 +64,6 @@
       "sub": "Latest Jobs",
       "url": "https://uppbpb.gov.in",
       "details": "Official notification for Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f62232a5a7fa",
-      "title": "Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     }
