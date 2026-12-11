@@ -1,27 +1,18 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-11 11:34:35 AM IST",
+  "updated_at": "2026-12-11 11:33:00 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 11,
-  "unseen_auto_published_count": 1384,
+  "pruned_posts_last_run": 90,
+  "unseen_auto_published_count": 1351,
   "category_counts": {
-    "latest_jobs": 367,
-    "results": 287,
-    "admit_cards": 296,
-    "answer_keys": 115,
+    "latest_jobs": 354,
+    "results": 284,
+    "admit_cards": 278,
+    "answer_keys": 118,
     "syllabus": 112,
-    "admissions": 207
+    "admissions": 205
   },
   "trending_top_6": [
-    {
-      "id": "2e8d379fabc1",
-      "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
-      "sub": "Date Extended",
-      "url": "https://apply.upessc.org/",
-      "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
-      "rushScore": 140,
-      "active": true
-    },
     {
       "id": "e4ffa7c123ad",
       "title": "Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse",
@@ -59,12 +50,21 @@
       "active": true
     },
     {
-      "id": "f8b36dafa326",
-      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
-      "sub": "Admit Card",
-      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
-      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 123,
+      "id": "85180eb226bc",
+      "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
+      "sub": "Today Last Date",
+      "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+      "details": "Application Fee For General, OBC, EWS : ₹ 750/- For SC / ST, PwBD : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 122,
+      "active": true
+    },
+    {
+      "id": "f52142fe5575",
+      "title": "Top Jobs: Gujarat Police recruitment for 13,152 posts; 935 vacancies in Bihar, over 15,000 jobs announced t...",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for Top Jobs: Gujarat Police recruitment for 13,152 posts; 935 vacancies in Bihar, over 15,000 jobs announced t.... Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 121,
       "active": true
     }
   ],
